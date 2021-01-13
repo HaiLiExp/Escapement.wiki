@@ -1,2 +1,4 @@
 Welcome to the Escapement wiki!
-![](https://github.com/HaiLiExp/Escapement/issues/1)
+
+This is the anti shock mechanism.
+![anti shock](https://github.com/HaiLiExp/Escapement/issues/1)
