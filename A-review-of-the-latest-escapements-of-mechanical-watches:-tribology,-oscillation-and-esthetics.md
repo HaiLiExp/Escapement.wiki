@@ -10,6 +10,7 @@ The geometry of this escapement is taken from gracad(1). The original geometry c
   
 ![](https://user-images.githubusercontent.com/71226859/104593247-aedcda00-566f-11eb-9e08-8186d855df80.jpg)
 
+While the impulse pin travels along its supplementary arc, the fork is not allowed to swing to the other side. This is ensured by the dart ("le dard" in French) and the circumferential of the small plateau. In the presence of the shock, the dart hits the circumferential of the small plateau and returns to its due position. When the impulse pin enters the fork, the notch in the small plateau allows the rotation of the fork. However, there is another critical moment that the notch frees the rotation of the fork before the impulse pin enters the fork. At this moment, the undesired rotation of the fork is prevented by the collision of the impulse pin with the corners of the fork ("les cornes" in French).
 
 (1) https://grabcad.com/library/eta-6497-1-complete-watch-movement 
 
