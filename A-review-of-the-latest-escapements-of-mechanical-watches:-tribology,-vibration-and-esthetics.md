@@ -28,15 +28,19 @@ Although no explanation is released by the producer, this modification optimize 
 
 ![](https://user-images.githubusercontent.com/71226859/104708097-8ca19580-571d-11eb-95b9-b3d6cd3b9123.jpg)
 
-Although the geometry details are not known clearly, it seems from the Rolex images that pallet jewel has a smaller angle with the tooth of the escape wheel. Due to the surface tension effect, this modification helps to maintains the lubricant due to higher curvature. The image below shows clearly that the lubricant resides in the angular space between these two surfaces. Since the escapement takes the major portion of the friction losses in the mechanical watch[5], this improvement might explain the improvement of the energy efficiency. 
+Although the geometry details are not known clearly, it seems from the Rolex images that pallet jewel has a smaller angle with the tooth of the escape wheel. In this surface tension driven dynamic wetting process, this modification helps to maintains the lubricant on the sliding interface due to higher curvature. The image below shows clearly that the lubricant resides in the angular space between these two surfaces. Since the escapement contributes the major portion of the friction losses in a mechanical watch[5], this improvement might explain the improvement of the energy efficiency. 
 
 ![](https://user-images.githubusercontent.com/71226859/104711427-a5ac4580-5721-11eb-86d6-f9dd8375e633.jpg)
 
-Another possible advantage of this geometry modification lies in the wear of the tooth of the escape wheel. The pallet jewel has a higher hardness (Mohs scale 9) than nickel-phosphorous (VH800), the material of the escape wheel. In the first part of impulse phase the edge of the tooth is subjected to friction and therefore wear, while in the second phase it is the entire surface of the tooth which slides. The Chronergy escapement reduces the first part of the impulse phase, while prolongs the second one. This leads to slower wear, and less severe geometry change of the tooth.
+Another possible advantage of this geometry modification lies in the abrasive wear of the tooth of the escape wheel. The pallet jewel has a higher hardness (Mohs scale 9) than nickel-phosphorous (VH800), the material of the escape wheel. In the first part of impulse phase the edge of the tooth is subjected to friction and therefore abrasion by the pallet jewel, while in the second part it is the entire surface of the tooth which slides. The Chronergy escapement reduces the first part of the impulse phase, while prolongs the second one. This leads to slower wear, and longer lifetime of the escape wheel.
 
 The silicon escapements - vibration and esthetics
 
 ![](https://user-images.githubusercontent.com/71226859/104717979-7817ca00-572a-11eb-98c1-9670a8981796.jpg)
+
+The images above exemplify the development of the silicon escapement. The fabrication technique DRIE (Deep reactive-ion etching) enables the creation of planar oscillators with complex and thin geometries. The Zenith Defy Inventor provides a typical example: by integrating multiple pendulum and cantilever such structures in a single silicon piece, this new escapement oscillates at 18 Hz, braking the monopoly position of the hairspring as a oscillator of the mechanical watch. Furthermore, its simpler construction and delicate geometry present also a different era of esthetics for this mechanical device. 
+
+
 
 
 [1] https://grabcad.com/library/eta-6497-1-complete-watch-movement
