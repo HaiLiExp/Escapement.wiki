@@ -4,7 +4,7 @@ The Swiss lever escapement is the most widely used escapement for mechanical wat
 
 ![](https://user-images.githubusercontent.com/71226859/104595654-2f510a00-5673-11eb-8bbc-ab4b345d008d.gif)
 
-The first impression would be, the Swiss lever escapement is self starting. The initial angular position of the balance wheel is set to be 90°, and the equilibrium position of the balance wheel is set on the line connecting the rotating axis of the balance wheel and that of the lever. The escape wheel applies a series of torque pulses to the balance wheel during the impulse phase when the tooth of the escape wheel pushes the pallet jewel and the pallet fork pushes the impulse pin on the balance wheel. Kinetic energy is accumulated in the balance wheel, and its amplitude of oscillation increases. Asymptotically, the amplitude reaches its equilibrium value when the energy consumption (by damping of hairspring and friction in the jewel bearing) rises to the level of the input energy. The torque on the balance wheel is set to 0.005 N.mm. Together with the damping coefficient of the hairspring, the stable amplitude of oscillation is determined to be roughly 150°. This value is notably smaller than a real watch, which ranges from 220° to 300°. This self-starting function has a prerequisite, the friction forces (between the pallet jewel and the tooth of escape wheel as well as in the bearings of lever and the balance wheel) do not stop the rotation of the lever completely. In this simulation the friction is completely neglected.
+The first impression would be, the Swiss lever escapement is self starting. The initial angular position of the balance wheel is set to be 90°, and the equilibrium position of the balance wheel is set on the line connecting the rotating axis of the balance wheel and that of the lever. The escape wheel applies a series of torque pulses to the balance wheel during the impulse phase when the tooth of the escape wheel pushes the pallet jewel and the pallet fork pushes the impulse pin on the balance wheel. Kinetic energy is accumulated in the balance wheel, and its amplitude of oscillation increases. Asymptotically, the amplitude reaches its equilibrium value when the energy consumption (by damping of hairspring and friction in the jewel bearing) rises to the level of the input energy. The torque on the balance wheel is set to 0.005 N.mm. Together with the damping coefficient of the hairspring, the stable amplitude of oscillation is determined to be roughly 130°. This value is notably smaller than a real watch, which ranges from 220° to 300°. This self-starting function has a prerequisite, the friction forces (between the pallet jewel and the tooth of escape wheel as well as in the bearings of lever and the balance wheel) do not stop the rotation of the lever completely. In this simulation the friction is completely neglected.
 
 The geometry of this escapement is taken from gracad [1]. The original geometry cannot be used directly due to interferences between the small plateau on the balance wheel and the fork on the lever. The diameter of the small plateau is reduced, while the notch in it is maintained. It is particularly important to elaborate the geometry of the small plateau since it is the anti-shock mechanism: explained as the two images below: 
   
@@ -14,15 +14,27 @@ While the impulse pin travels along its supplementary arc, the fork is not allow
 
 ![](https://user-images.githubusercontent.com/71226859/104641221-c6d14f80-56a9-11eb-8062-fb61c4f75ebc.gif)
 
-The mechanical watch counts the time by "beats", which is the half period of the oscillating motion of the balance wheel - hairspring assembly. The precision of the oscillation period of the balance wheel - hairspring assembly is therefore of critical importance. As Roger Smith has coined [2], the movement of the oscillator should be detached, in other words, the perturbation of the pallet fork on the oscillation should be limited. The following plot of the angular position of the balance wheel demonstrates this important factor of success of the Swiss lever escapement: the sinuous curves retains its principle shape with small perturbation at the peaks. For a real watch is limited to the peaks of the sinuous curves.
+The mechanical watch counts the time by "beats", which is the half period of the oscillating motion of the balance wheel - hairspring assembly. The precision of the oscillation period of the balance wheel - hairspring assembly is therefore of critical importance. As Roger Smith has coined [2], the movement of the oscillator should be detached, in other words, the perturbation of the pallet fork on the oscillation should be limited. The following plot of the angular position of the balance wheel demonstrates this important factor of success of the Swiss lever escapement: the sinuous curves retains its shape.
 
-![](https://user-images.githubusercontent.com/71226859/104643079-1add3380-56ac-11eb-993c-5c5fe307aa23.jpg)
+![](https://user-images.githubusercontent.com/71226859/104700646-c4f0a600-5714-11eb-8dc5-e519b800e4dc.jpg)
 
 Rolex 3255 - friction and wear
 
-The Chronergy escapement in the Rolex caliber 3255 raises the energy efficiency by 15%. It is an optimized Swiss lever escapement with 90% of the parts redesigned and including 14 patents. One of the specialties is that "the thickness of the pallet stones has been reduced by half while the contact surfaces of the escape wheel teeth have been doubled" [3], as the image below explains visually.
+The Chronergy escapement in the Rolex caliber 3255 raises the energy efficiency by 15%. It is an optimized Swiss lever escapement with 90% of the parts redesigned and including 14 patents. One of the inventions is that "the thickness of the pallet stones has been reduced by half while the contact surfaces of the escape wheel teeth have been doubled" [3], as the image below explains visually.
 
 ![](https://user-images.githubusercontent.com/71226859/104640631-03e91200-56a9-11eb-95af-b2a46933d2c7.jpg)
+
+Although no explanation is released by the producer, this modification optimize the tribological performance of the escapement. The impulse phase is divided into two parts. In the first part, the edge of the tooth of the escape wheel pushes the pallet jewel; while in the second part, the surface of the tooth of the escape wheel pushes the edge of the pallet jewel, as shown by the two images below [4]
+
+![](https://user-images.githubusercontent.com/71226859/104708097-8ca19580-571d-11eb-95b9-b3d6cd3b9123.jpg)
+
+Although the geometry details are not known clearly, it seems from the Rolex images that pallet jewel has a smaller angle with the tooth of the escape wheel. Due to the surface tension effect, this modification helps to maintains the lubricant due to higher curvature. The image below shows clearly that the lubricant resides in the angular space between these two surfaces. Since the escapement takes the major portion of the friction losses in the mechanical watch[5], this improvement might explain the improvement of the energy efficiency. 
+
+![](https://user-images.githubusercontent.com/71226859/104711427-a5ac4580-5721-11eb-86d6-f9dd8375e633.jpg)
+
+Another possible advantage of this geometry modification lies in the wear of the tooth of the escape wheel. The pallet jewel has a higher hardness (Mohs scale 9) than nickel-phosphorous (VH800), the material of the escape wheel. In the first part of impulse phase the edge of the tooth is subjected to friction and therefore wear, while in the second phase it is the entire surface of the tooth which slides. The Chronergy escapement reduces the first part of the impulse phase, while prolongs the second one. This leads to slower wear, and less severe geometry change of the tooth.
+
+The silicon escapements - vibration and esthetics
 
 
 [1] https://grabcad.com/library/eta-6497-1-complete-watch-movement
@@ -31,6 +43,11 @@ The Chronergy escapement in the Rolex caliber 3255 raises the energy efficiency 
 
 [3] https://www.rolex.com/content/dam/rolexcom/products/collections/calibre-3255/e-brochures/02_Brochure_Calibre_3255_English.pdf
 
+[4] https://www.youtube.com/watch?v=Wmk2mA6dg3o
 
-The silicon escapements
+[5] http://www.abbeyclock.com/oil.html
+
+
+
+
 
