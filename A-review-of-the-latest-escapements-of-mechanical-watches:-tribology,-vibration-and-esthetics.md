@@ -40,8 +40,11 @@ The silicon escapements - vibration and esthetics
 
 The images above exemplify the development of the silicon escapement. The fabrication technique DRIE (Deep reactive-ion etching) enables the creation of planar oscillators with complex and thin geometries. The Zenith Defy Inventor provides a typical example: by integrating multiple pendulum and cantilever such structures in a single silicon piece, this new escapement oscillates at 18 Hz, braking the monopoly position of the hairspring as a oscillator of the mechanical watch. Furthermore, its simpler construction and delicate geometry present also a different era of esthetics for this mechanical device. 
 
+In the spirit of the Zenith Defy Inventor, three structures are drafted as an attempt of blending oscillator with the esthetics as the following images show. The silicon plate has a diameter of 30 mm, a thickness of 0.5 mm and the line structures have a width of 0.1 mm. The first structure is composed of straight and circular lines. The second structure takes the first one as a basis and introduces the shape of dolphin for the esthetic purpose. The third one is a representation of the Eiffel Tower. These three structures have their lowest natural frequencies as 49.1 Hz, 61.6 Hz and 85.2 Hz and all in the direction perpendicular to the plane of the silicon plate. The red shadow shapes show the original position of these structures, while the black shapes show the structure in vibration. The pseudo color show the amplitude of vibration.
 
+![](https://user-images.githubusercontent.com/71226859/104740905-c89e2000-5748-11eb-93cd-076258a0168e.jpg)
 
+These primitive drafts infer the potential of the 
 
 [1] https://grabcad.com/library/eta-6497-1-complete-watch-movement
 
