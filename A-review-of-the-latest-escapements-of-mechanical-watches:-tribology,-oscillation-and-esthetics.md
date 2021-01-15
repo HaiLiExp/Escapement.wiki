@@ -16,7 +16,7 @@ While the impulse pin travels along its supplementary arc, the fork is not allow
 
 The mechanical watch counts the time by "beats", which is the half period of the oscillating motion of the balance wheel - hairspring assembly. The precision of the oscillation period of the balance wheel - hairspring assembly is therefore of critical importance. As Roger Smith has coined [2], the movement of the oscillator should be detached, in other words, the perturbation of the pallet fork on the oscillation should be limited. The following plot of the angular position of the balance wheel demonstrates this important factor of success of the Swiss lever escapement: the sinuous curves retains its shape.
 
-![](https://user-images.githubusercontent.com/71226859/104700646-c4f0a600-5714-11eb-8dc5-e519b800e4dc.jpg)
+![](https://user-images.githubusercontent.com/71226859/104714950-20775f80-5726-11eb-8757-e3ff129ca238.jpg)
 
 Rolex 3255 - friction and wear
 
@@ -35,6 +35,8 @@ Although the geometry details are not known clearly, it seems from the Rolex ima
 Another possible advantage of this geometry modification lies in the wear of the tooth of the escape wheel. The pallet jewel has a higher hardness (Mohs scale 9) than nickel-phosphorous (VH800), the material of the escape wheel. In the first part of impulse phase the edge of the tooth is subjected to friction and therefore wear, while in the second phase it is the entire surface of the tooth which slides. The Chronergy escapement reduces the first part of the impulse phase, while prolongs the second one. This leads to slower wear, and less severe geometry change of the tooth.
 
 The silicon escapements - vibration and esthetics
+
+![](https://user-images.githubusercontent.com/71226859/104717979-7817ca00-572a-11eb-98c1-9670a8981796.jpg)
 
 
 [1] https://grabcad.com/library/eta-6497-1-complete-watch-movement
