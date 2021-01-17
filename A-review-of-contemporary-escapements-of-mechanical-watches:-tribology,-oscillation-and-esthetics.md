@@ -28,7 +28,7 @@ Although no explanation is released by the producer, this modification optimize 
 
 ![](https://user-images.githubusercontent.com/71226859/104708097-8ca19580-571d-11eb-95b9-b3d6cd3b9123.jpg)
 
-Although the geometry details are not known clearly, it seems from the Rolex images that pallet jewel has a smaller angle with the tooth of the escape wheel. In this surface tension driven dynamic wetting process, this modification helps to maintains the lubricant on the sliding interface due to higher curvature. The image below shows clearly that the lubricant resides in the angular space between these two surfaces. Since the escapement contributes the major portion of the friction losses in a mechanical watch[5], this improvement might explain the improvement of the energy efficiency. 
+Although the geometry details are not known clearly, it seems from the Rolex images that pallet jewel has a smaller angle with the tooth of the escape wheel. In this surface tension driven dynamic wetting process, this modification helps to maintains the lubricant on the sliding interface due to higher curvature. The image below shows clearly that the lubricant resides in the angular space between these two surfaces [5]. Since the escapement contributes the major portion of the friction losses in a mechanical watch [6], this improvement might explain the improvement of the energy efficiency. 
 
 ![](https://user-images.githubusercontent.com/71226859/104711427-a5ac4580-5721-11eb-86d6-f9dd8375e633.jpg)
 
@@ -44,7 +44,7 @@ In the spirit of the Zenith Defy Inventor three structures are drafted as an att
 
 ![](https://user-images.githubusercontent.com/71226859/104740905-c89e2000-5748-11eb-93cd-076258a0168e.jpg)
 
-These concepts are incomplete by missing at least two critical functions. The first one is of course the connection with the escape wheel. The second is the anti-shock function, like the 6 pins in the oblong shape at the circumferential of the Zenith Defy Inventor. An further challenge of such design is partially technical, and partially philosophical: the high frequency. A high frequency enables high accuracy, but the perception of this utility is probably questionable for daily use, at least for non-professionals. High frequency also means high friction at the bearing of the escape wheel, which imposes a challenge on lubrication. As Roger Smith has enlightened in his lecture [6]: "smaller creature generally have faster heart rates, and shorter lifespan. The same correlation can be made with the fast speed watches which take lessons from the natural world." Between the accuracy and the service time interval, the balance of priority tends to tilt to the latter.
+These concepts are incomplete by missing at least two critical functions. The first one is of course the connection with the escape wheel. The second is the anti-shock function, like the 6 pins in the oblong shape at the circumferential of the Zenith Defy Inventor. An further challenge of such design is partially technical, and partially philosophical: the high frequency. A high frequency enables high accuracy, but the perception of this utility is probably questionable for daily use, at least for non-professionals. High frequency also means high friction at the bearing of the escape wheel, which imposes a challenge on lubrication. As Roger Smith has enlightened in his lecture [7]: "smaller creature generally have faster heart rates, and shorter lifespan. The same correlation can be made with the fast speed watches which take lessons from the natural world." Between the accuracy and the service time interval, the balance of priority tends to tilt to the latter.
 
 [1] https://grabcad.com/library/eta-6497-1-complete-watch-movement
 
@@ -54,9 +54,11 @@ These concepts are incomplete by missing at least two critical functions. The fi
 
 [4] https://www.youtube.com/watch?v=Wmk2mA6dg3o
 
-[5] http://www.abbeyclock.com/oil.html
+[5] https://omegaforums.net/threads/basic-watchmaking-tips-oiling-part-4-the-escapement.87072/
 
-[6] https://www.youtube.com/watch?v=cAbJLCfVKJc&t=3352s
+[6] http://www.abbeyclock.com/oil.html
+
+[7] https://www.youtube.com/watch?v=cAbJLCfVKJc&t=3352s
 
 
 
